@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+    <string>com.nandrillusions.spagetticollector</string>
+
+    <key>CFBundleName</key>
+    <string>SpagettiCollector</string>
+
+    <key>CFBundleExecutable</key>
+    <string>SpagettiCollector</string>
+
+    <key>CFBundleDisplayName</key>
+    <string>SpagettiCollector</string>
+
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+
+    <key>CFBundleIconFile</key>
+    <string>SpagettiCollector</string>
+
+    <key>CFBundleVersion</key>
+    <string>1</string>
+
+    <key>NSHumanReadableCopyright</key>
+    <string>© 2025 NandrIllusions. All rights reserved.</string>
+
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.developer-tools</string>
+
+    <key>NSAboutPanelOptionApplicationVersion</key>
+    <string>1.0</string>
+
+    <key>NSCreditsFile</key>
+    <string>Credits</string>
+
+    <key>NSAboutPanelOptionCredits</key>
+    <string>Made with ❤️ by NandrIllusions | https://github.com/Nevrik-core</string>
+
+</dict>
+</plist>
